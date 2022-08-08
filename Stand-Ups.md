@@ -5,3 +5,6 @@ Below are our Stand-Up files:
 
 [Week 2](https://docs.google.com/spreadsheets/d/1rZttt-nedNihrQ1PrczntfVZBvpLWx2B/edit#gid=1210610805)
 
+[Week 3](https://docs.google.com/spreadsheets/d/1K9HVVmaRY0Y5YcXhOFUrL_5saEOptdB1IiXMUemTmsU/edit#gid=574549657)
+
+
