@@ -11,10 +11,10 @@ Jairo Diaz-Ortiz
 * Be more diligent in working every day or having a more consistent schedule
 
 Jonathan Lang
-*
-*
-*
-*
+* I finished the main elements of the project; however, by the near end of the project I had lot of backlog features piled up for stretch goals. 
+* Actually implementing a DAO design in my project.
+* During the earlier phase of my project my updated inputs wouldn't connect with the database, but eventually it was resolved.
+* Dedicate more resouce and time on making a clear plan including possible backlog features. 
 
 Matt Fox
 *
