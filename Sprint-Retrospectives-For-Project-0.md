@@ -17,10 +17,10 @@ Jonathan Lang
 * Dedicate more resouce and time on making a clear plan including possible backlog features. 
 
 Matt Fox
-*
-*
-*
-*
+* I feel that I was was pretty well organized. My Files and code was organized in a way that made logical sense and were able to interact with each other in an appropriate way. 
+* Checking user input validation as I went really helped me to make sure that there wouldn't be any issues with that as well.
+* One thing that I didn't expect to do have to do as much of was going back and modifying methods that I thought were already finished. Occasionally I ran into issues where I wanted to call a method I already made somewhere else but with how it was coded I ended up needing to change the method a bit before it would work properly. This can be solved by better planning for what methods will be called and when they will be needed.
+* For the next sprint I could make things better by taking more time in the beginning to plan out what methods each object will need to call to structure my code better. 
 
 Kira Smiley
 *
