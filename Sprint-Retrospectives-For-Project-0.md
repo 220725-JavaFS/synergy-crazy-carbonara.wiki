@@ -23,10 +23,10 @@ Matt Fox
 * For the next sprint I could make things better by taking more time in the beginning to plan out what methods each object will need to call to structure my code better. 
 
 Kira Smiley
-*
-*
-*
-*
+* I was very disorganized to start but once I got my bearings I adapted a more organized approach to building my code, although I was not quite as organized as I would have liked.
+* One thing I tried that worked well for me was focussing on coding in blocks.
+* Towards the beginning of the project I got a stack overflow error in java which was definitely unexcepted. In the end, the problem was simple enough for me to resolve the error even though generally it is not recommended to try to do so. I also didn't expect it to be so difficult to get my account balances to match up when making deposits, withdrawals, and transfers but I believe part of that problem was that I only loosely understood how to use objects in java and their importance at the start of the project.
+* I could definitely make the next sprint better by touching up my organizational skills and managing my time more efficiently.
 
 Ryan Brooks
 *
