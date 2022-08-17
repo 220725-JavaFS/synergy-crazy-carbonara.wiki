@@ -9,5 +9,7 @@ Below are our Stand-Up files:
 
 [Week 4](https://docs.google.com/spreadsheets/d/1IeVWiiP_692_JzTVCeVmsfivxA3o31yPL99kjHiJGzo/edit#gid=1210610805)
 
+[Week 5](https://docs.google.com/spreadsheets/d/1Jm8Y0oI4IuF9vDFYk3q6atCchxGuhF2kSimqnHKEahE/edit#gid=921407528)
+
 
 
