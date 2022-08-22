@@ -11,5 +11,5 @@ Below are our Stand-Up files:
 
 [Week 5](https://docs.google.com/spreadsheets/d/1Jm8Y0oI4IuF9vDFYk3q6atCchxGuhF2kSimqnHKEahE/edit#gid=921407528)
 
-
+[Week 6](https://docs.google.com/spreadsheets/d/1GE_E6LMoQNn_NBw9bz8yJ3nccrGxUCynoqwcZ8fJvXU/edit#gid=1210610805)
 
