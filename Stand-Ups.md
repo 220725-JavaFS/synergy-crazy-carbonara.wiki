@@ -1,9 +1,7 @@
 Welcome to the synergy-crazy-carbonara wiki!
 Below are our Stand-Up files:
 
-[Week 1](https://docs.google.com/spreadsheets/d/1y8tAFMN9sev54wBGx5jo1RLHFRi6JfPb/edit#gid=1210610805)                                  
-
-[Week 5](https://docs.google.com/spreadsheets/d/1Jm8Y0oI4IuF9vDFYk3q6atCchxGuhF2kSimqnHKEahE/edit#gid=921407528)
+[Week 1](https://docs.google.com/spreadsheets/d/1y8tAFMN9sev54wBGx5jo1RLHFRi6JfPb/edit#gid=1210610805)
 
 [Week 2](https://docs.google.com/spreadsheets/d/1rZttt-nedNihrQ1PrczntfVZBvpLWx2B/edit#gid=1210610805)
 
