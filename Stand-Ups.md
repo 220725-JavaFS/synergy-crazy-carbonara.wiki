@@ -13,3 +13,6 @@ Below are our Stand-Up files:
 
 [Week 6](https://docs.google.com/spreadsheets/d/1GE_E6LMoQNn_NBw9bz8yJ3nccrGxUCynoqwcZ8fJvXU/edit#gid=1210610805)
 
+[Week 7](https://docs.google.com/spreadsheets/d/1SDziFQ7iSTjUcGbcAcrpmF_ZbzPTy3OqTEvBAo_969k/edit#gid=921407528)
+
+
