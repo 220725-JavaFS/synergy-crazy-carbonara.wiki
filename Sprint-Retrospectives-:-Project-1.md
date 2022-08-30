@@ -11,10 +11,10 @@ Jairo Diaz-Ortiz
 * Be more diligent with my schedule
 
 Jonathan Lang
-*
-*
-*
-*
+* Learned how to use technologies like Postman/Tomcat.
+* Lessons from Project 0 helped me get familiarize myself with Project 1
+* More planning and understanding of core concept was needed
+* Utilize more tables into my project to demonstrate more complexity
 
 Matt Fox
 *
