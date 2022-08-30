@@ -5,10 +5,10 @@
 * How can I make the next Sprint better?
 
 Jairo Diaz-Ortiz
-*
-*
-*
-*
+* I was more organized compared to what I was in the last project
+* I have asked for help and my coworkers helped me with complex concepts
+* The testing part was more difficult than I thought
+* Be more diligent with my schedule
 
 Jonathan Lang
 *
