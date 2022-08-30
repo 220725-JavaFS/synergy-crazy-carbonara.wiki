@@ -17,10 +17,10 @@ Jonathan Lang
 * Utilize more tables into my project to demonstrate more complexity
 
 Matt Fox
-*
-*
-*
-*
+* For this sprint I did a better job of staying organized. I felt that I had good time management skills throughout the project.
+* What worked well for me was creating and testing my ORM first before starting on my webapp. This made sure that it worked when I was trying to integrate it into the webapp later. 
+* I didn't expect everything to work right away when integrating my ORM into my project and connecting to tomcat. Having the connections work right away really relived some of my stress Since I didn't need to go back and debug them. 
+* Communicating and working with the group.
 
 Kira Smiley
 * Compared to project 0, I was much more organized in my approach to completing this sprint. I separated the project into smaller, more manageable blocks and had an easier time sticking to one block at a time.
