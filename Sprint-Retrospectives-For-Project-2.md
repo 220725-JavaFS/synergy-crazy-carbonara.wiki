@@ -24,10 +24,12 @@ Matt Fox
 * Better communication
 
 Kira Smiley
-* This sprint I stayed organized relatively easily. It was a
-* One thing that worked well for me for this project was extensively researching ORMs and reflection until I had a firm understanding of both concepts. This made creating my custom ORM much easier.  
-* There were no jarring surprises for this sprint. Everything went as planned for the most part.
-* One way I think I can make the next sprint better is to have more collaboration between my teammates. In that way, it'll be completed quickly and efficiently as well as hopefully be more creative. 
+* This sprint I stayed organized relatively easily. Even so, it was more difficult than usual because I had to adjust to working with a team and rapidly changing objectives but overall I was able to commit to tasks in a structured manner.
+* One thing that worked well for me for this project was performing my tasks in blocks as opposed to trying to finish everything all at once with no particular structure.  
+* I really didn't expect to have such a hard time understanding and implementing httpSessions and Jenkins/Docker. It was a major setback for this project.
+* I am determined to learn httpSessions and Jenkins/Docker in order to keep them from being setbacks during the next project.
+* Initially, communication amongst the team was staggered and unorganized but once everyone had a better understanding of the project goals and their individual tasks it became more efficient. During the last week, collaboration amongst the team was especially high and contributed to a better working/looking project overall.
+* Teamwork for this sprint was great. I don't think there are many improvements to be made. Everyone was eager, helpful, and willing to acknowledge novel or opposing ideas.
 
 Ryan Brooks
 * I was well organized the spring tasks
