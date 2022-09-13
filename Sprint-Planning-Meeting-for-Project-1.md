@@ -16,8 +16,8 @@ Matt Fox
 *
 
 Kira Smiley
-* [Project Planning Document] (https://docs.google.com/document/d/1X1rIi6-zRW8EqcjmLeMH3jI0w0LuIClT/edit)
-* [Role Assignments in Figma] (https://www.figma.com/file/TdJh2t4vCthXTWSmYrnf0A/VideoGame-Info?node-id=0%3A1)
+* [Project Planning Document](https://docs.google.com/document/d/1X1rIi6-zRW8EqcjmLeMH3jI0w0LuIClT/edit)
+* [Role Assignments in Figma](https://www.figma.com/file/TdJh2t4vCthXTWSmYrnf0A/VideoGame-Info?node-id=0%3A1)
 
 Ryan Brooks
 *
