@@ -12,11 +12,14 @@ Jairo Diaz-Ortiz
 * The testing part was more difficult than I thought
 * Be more diligent with my schedule
 
+
 Matt Fox
-* For this sprint I did a better job of staying organized. I felt that I had good time management skills throughout the project.
-* What worked well for me was creating and testing my ORM first before starting on my webapp. This made sure that it worked when I was trying to integrate it into the webapp later. 
-* I didn't expect everything to work right away when integrating my ORM into my project and connecting to tomcat. Having the connections work right away really relived some of my stress Since I didn't need to go back and debug them. 
-* Communicating and working with the group.
+* For this sprint I did a good job of communicating with my group and getting making sure that the different branches were integrated together.
+* What worked well for me was communicating on set times to work on pieces of the project with group members so that we could help each other with problems and make sure both pieces still worked after integrating
+* I didn't expect to run into so much trouble connecting to the API. Luckily I was able to find a workaround after a long time.
+* Start better organizing from the beginning and have a clear leader.
+* Communication started off rough but got better as time went on
+* Better communication
 
 Kira Smiley
 * This sprint I stayed organized relatively easily. It was a
