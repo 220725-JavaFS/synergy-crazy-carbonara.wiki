@@ -17,7 +17,7 @@ Matt Fox
 * Communicating and working with the group.
 
 Kira Smiley
-* Compared to project 0, I was much more organized in my approach to completing this sprint. I separated the project into smaller, more manageable blocks and had an easier time sticking to one block at a time.
+* This sprint I stayed organized relatively easily. It was a
 * One thing that worked well for me for this project was extensively researching ORMs and reflection until I had a firm understanding of both concepts. This made creating my custom ORM much easier.  
 * There were no jarring surprises for this sprint. Everything went as planned for the most part.
 * One way I think I can make the next sprint better is to have more collaboration between my teammates. In that way, it'll be completed quickly and efficiently as well as hopefully be more creative. 
