@@ -30,7 +30,9 @@ Kira Smiley
 * One way I think I can make the next sprint better is to have more collaboration between my teammates. In that way, it'll be completed quickly and efficiently as well as hopefully be more creative. 
 
 Ryan Brooks
-*
-*
-*
-*
+* I was well organized the spring tasks
+* i worked on the IGDB API, Junit, LogBack
+* My pace was too slow and loss of a teammate 
+* My pace has to get better 
+* Communication was typical for a entry-level group setting
+* There Improvements in all areas
