@@ -7,10 +7,12 @@
 * What could be done to improve teamwork?
 
 Jairo Diaz-Ortiz
-* I was more organized compared to what I was in the last project
-* I have asked for help and my coworkers helped me with complex concepts
-* The testing part was more difficult than I thought
-* Be more diligent with my schedule
+* I wasn't as organized as my last project. My first time working with other people in a professional environment was a new thing for me.
+* I have asked for help and my coworkers helped me with complex concepts.
+* The API didn't work as I expected and Docker was tricker to implement.
+* Get a fast start on the project and to understand roles more clearly.
+* A bit rusty but gotten a lot better at the end.
+* More communication at the beginning of the project would help more. 
 
 
 Matt Fox
