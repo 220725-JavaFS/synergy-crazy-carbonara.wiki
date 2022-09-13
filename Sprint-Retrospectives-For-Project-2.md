@@ -10,12 +10,6 @@ Jairo Diaz-Ortiz
 * The testing part was more difficult than I thought
 * Be more diligent with my schedule
 
-Jonathan Lang
-* Learned how to use technologies like Postman/Tomcat.
-* Lessons from Project 0 helped me get familiarize myself with Project 1
-* More planning and understanding of core concept was needed
-* Utilize more tables into my project to demonstrate more complexity
-
 Matt Fox
 * For this sprint I did a better job of staying organized. I felt that I had good time management skills throughout the project.
 * What worked well for me was creating and testing my ORM first before starting on my webapp. This made sure that it worked when I was trying to integrate it into the webapp later. 
