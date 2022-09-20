@@ -26,8 +26,12 @@ Matt Fox
 
 Kira Smiley
 
-*
-*
+* This sprint was by far the most organized. One reason for this may be that we are working with a feature instead of building an entire web application from start to finish.
+* One thing that went well was the initial research for our feature. Doing thorough research on it first helped us then decide how the workload should be divided.
+* We encountered some unexpected problems when trying to test the existing service classes in the backend but they were eventually resolved.
+* I think if we follow the same organizational patterns as this sprint then the next sprint should be just as good.
+* Communication among the team was great, we've been collaborating well with one another.
+* I don't believe any improvements need to be made.
 
 Ryan Brooks
 
