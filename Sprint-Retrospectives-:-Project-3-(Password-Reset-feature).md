@@ -35,5 +35,6 @@ Kira Smiley
 
 Ryan Brooks
 
-*
-*
+* Added Component Testing And Service Testing To Password Reset Send Email Component
+* Functional Pieces Inside Of The Ts File For Password Reset Send Email That Are Used To Add In Certain Logic At Certain Times
+* For Me Personally, I Used Some Established Knowledge When Completing This Feature
