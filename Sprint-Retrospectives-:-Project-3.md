@@ -21,7 +21,7 @@ Matt Fox
 * What worked well for me was taking time to help others work on their tasks when I was finished with mine.
 * I wasn't expecting us to be able to complete features as soon as we did.
 * Communication was good. we all had a good idea of where other team members were while working on our features.
-*Further communication between teams
+* Further communication between teams
 
 Kira Smiley
 
