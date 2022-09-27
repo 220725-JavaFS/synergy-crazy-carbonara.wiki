@@ -37,3 +37,5 @@ Ryan Brooks
 * Added Component Testing And Service Testing To Password Reset Send Email Component
 * Functional Pieces Inside Of The Ts File For Password Reset Send Email That Are Used To Add In Certain Logic At Certain Times
 * For Me Personally, I Used Some Established Knowledge When Completing This Feature
+* Send/Transfer Money is fully functional and i personally fixed a spelling error in one of the messages.
+* Everything seems to be ready right around the code freeze tomorrow (9/28/22)
