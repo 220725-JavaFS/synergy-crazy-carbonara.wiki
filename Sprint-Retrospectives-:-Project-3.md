@@ -17,12 +17,11 @@ Jairo Diaz-Ortiz
 
 Matt Fox
 
-* Since this was only one feature it was much more organized than our previous project.
-* What worked well for me was taking time to help Jairo and Ryan understand how to structure their front-end parts to connect to the backend.
-* I wasn't expecting us to have a feature small enough to finish in under a week.
-* I think I can make the next sprint better by planning more what data should be sent between the front and back ends so everyone understands the objects they are working with.
-* Communication was good. we all had a good idea of where our other team members were at throughout working on our feature.
-* Making sure everyone is aware from the beginning what type of data they should receive and send.
+* For this sprint everything was much more organized by breaking down tasks into features.
+* What worked well for me was taking time to help others work on their tasks when I was finished with mine.
+* I wasn't expecting us to be able to complete features as soon as we did.
+* Communication was good. we all had a good idea of where other team members were while working on our features.
+*Further communication between teams
 
 Kira Smiley
 
