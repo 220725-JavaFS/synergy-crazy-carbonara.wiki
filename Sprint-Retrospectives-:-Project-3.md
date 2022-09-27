@@ -9,8 +9,9 @@
 Jairo Diaz-Ortiz
 
 * I believe I was more organized than in the last previous project.
-* Brushing up my knowledge of angular.
-* I did not expect this to be more streamlined.
+* Being a bit more proactive in meetings and more open in collaboration
+* I did not expect this to be more streamlined. Our Scrum leader (Matt nelson)
+was especially helpful in the organization of our team
 * Be more proactive in other both ends (frontend and backend) of the project.
 * Better than last time. More practice makes good communication.
 * More communication I believe. But it was all right nonetheless.
