@@ -11,7 +11,8 @@ Jairo Diaz-Ortiz
 * I believe I was more organized than in the last previous project.
 * Being a bit more proactive in meetings and more open in collaboration
 * I did not expect this to be more streamlined. Our Scrum leader (Matt nelson)
-was especially helpful in the organization of our team
+was especially helpful in the organization of our team. Testing took quite a bit however
+we managed to get through this.
 * Be more proactive in other both ends (frontend and backend) of the project.
 * Better than last time. More practice makes good communication.
 * More communication I believe. But it was all right nonetheless.
